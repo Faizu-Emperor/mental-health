@@ -1,0 +1,24 @@
+{
+  "id2label": {
+    "0": "Anxiety",
+    "1": "Bipolar",
+    "2": "Depression",
+    "3": "Normal",
+    "4": "Personality disorder",
+    "5": "Stress",
+    "6": "Suicidal"
+  },
+  "temperature": 1.398638367652893,
+  "confidence_threshold": 0.7000000000000004,
+  "suicidal_threshold": 0.34058186411857605,
+  "severity": {
+    "Anxiety": 2,
+    "Bipolar": 2,
+    "Depression": 3,
+    "Normal": 0,
+    "Personality disorder": 2.5,
+    "Stress": 1,
+    "Suicidal": 4
+  },
+  "max_len": 192
+}
